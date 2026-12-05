@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pixinsight.com.tw",
+        "pixnet.tw",
+        "pixnet.net",
+        "pixnet.cc",
+        "pixplug.in",
+        "pimg.tw",
+        "pixanalytics.com",
+        "pixnet.pro",
+        "pixfs.net"
+      ]
+    }
+  ],
+  "version": 2
+}

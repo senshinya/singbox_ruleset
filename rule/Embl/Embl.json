@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "embl.it",
+        "ebi.ac.uk",
+        "embl-hamburg.de",
+        "embl.org",
+        "emblstatic.net",
+        "embl.fr",
+        "embl.de"
+      ]
+    }
+  ],
+  "version": 2
+}

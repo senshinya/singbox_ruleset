@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "is-a-hunter.com",
+        "blogdns.org",
+        "dyn.com",
+        "dyndns-pics.com",
+        "from-pr.com",
+        "dyndns.org",
+        "dyndns-ip.com",
+        "from-sd.com"
+      ]
+    }
+  ],
+  "version": 2
+}
