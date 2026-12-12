@@ -1,0 +1,33 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "1drv",
+        "onedrive",
+        "skydrive"
+      ],
+      "domain_suffix": [
+        "onedrive.com",
+        "onedrive.live.com",
+        "spoprod-a.akamaihd.net",
+        "sharepoint.com",
+        "storage.live.com",
+        "oneclient.sfx.ms",
+        "sharepointonline.com",
+        "1drv.com",
+        "storage.msn.com",
+        "photos.live.com",
+        "microsoftpersonalcontent.com",
+        "livefilestore.com",
+        "skydrive.wns.windows.com"
+      ]
+    },
+    {
+      "process_name": [
+        "OneDrive",
+        "OneDriveUpdater"
+      ]
+    }
+  ],
+  "version": 2
+}

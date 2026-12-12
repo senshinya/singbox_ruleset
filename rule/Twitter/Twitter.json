@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "twitter"
+      ],
+      "domain_suffix": [
+        "twttr.net",
+        "twitpic.com",
+        "cms-twdigitalassets.com",
+        "twitterinc.com",
+        "tweetdeck.com",
+        "x.com",
+        "ads-twitter.com",
+        "twttr.com",
+        "twimg.co",
+        "twitteroauth.com",
+        "twitter.com",
+        "twtrdns.net",
+        "grok.com",
+        "tellapart.com",
+        "periscope.tv",
+        "twitter.biz",
+        "twitter.jp",
+        "vine.co",
+        "twvid.com",
+        "pscp.tv",
+        "twitterstat.us",
+        "twimg.org",
+        "twimg.com",
+        "t.co",
+        "twittercommunity.com",
+        "twitterflightschool.com"
+      ],
+      "ip_cidr": [
+        "209.237.192.0/19",
+        "192.133.76.0/22",
+        "199.59.148.0/22",
+        "69.195.160.0/19",
+        "202.160.128.0/22",
+        "199.96.56.0/21"
+      ]
+    }
+  ],
+  "version": 2
+}

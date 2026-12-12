@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "wixmp.com",
+        "wixsite.com",
+        "wixstatic.com",
+        "wixanswers.com",
+        "wix-code.com",
+        "wix.com",
+        "editorx.com",
+        "wixapps.net",
+        "parastorage.com"
+      ]
+    }
+  ],
+  "version": 2
+}

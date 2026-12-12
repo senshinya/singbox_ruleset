@@ -1,0 +1,55 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "devimages-cdn.apple.com",
+        "mask.icloud.com",
+        "news-events.apple.com",
+        "np-edge.itunes.apple.com",
+        "books.itunes.apple.com",
+        "docs-assets.developer.apple.com",
+        "cdn.apple-cloudkit.com",
+        "api-glb-sea.smoot.apple.com",
+        "uts-api.itunes.apple.com",
+        "cvws.icloud-content.com",
+        "news-client.apple.com",
+        "gspe1-ssl.ls.apple.com",
+        "devstreaming-cdn.apple.com",
+        "mask-h2.icloud.com",
+        "news-assets.apple.com",
+        "hls-svod.itunes.apple.com",
+        "tv.applemusic.com",
+        "lookup-api.apple.com",
+        "news-edge.apple.com",
+        "developer.apple.com",
+        "js-cdn.music.apple.com",
+        "sandbox.itunes.apple.com",
+        "itunes.apple.com",
+        "apple.comscoreresearch.com",
+        "mask-api.icloud.com",
+        "play-edge.itunes.apple.com",
+        "testflight.apple.com"
+      ],
+      "domain_suffix": [
+        "apple-dns.net",
+        "cdn-apple.com",
+        "apps.apple.com",
+        "blobstore.apple.com",
+        "ocsp.apple.com",
+        "apple.news",
+        "tv.apple.com",
+        "digicert.com",
+        "hls-amt.itunes.apple.com",
+        "audio-ssl.itunes.apple.com",
+        "appsto.re",
+        "hls.itunes.apple.com"
+      ]
+    },
+    {
+      "process_name": [
+        "LookupViewService"
+      ]
+    }
+  ],
+  "version": 2
+}

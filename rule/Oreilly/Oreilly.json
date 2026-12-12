@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "orl.ly",
+        "oreilly.com.cn",
+        "oreilly.com",
+        "oreilly.review",
+        "oreillystatic.com",
+        "oreil.ly"
+      ]
+    }
+  ],
+  "version": 2
+}

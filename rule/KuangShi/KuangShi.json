@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "koalacam.net",
+        "datafun.vip",
+        "faceplusplus.com.cn",
+        "kaolacam.net",
+        "xcyuntech.cn",
+        "xlsdn.com",
+        "imageplusplus.net",
+        "kuangshitech.com",
+        "xiaodaijl.com",
+        "brainplusplus.com.cn",
+        "megvii.com",
+        "visionhacker.com",
+        "brainpp.cn",
+        "faceplusplus.com",
+        "xlsdn.cn",
+        "yuesuoping.com",
+        "faceid.com",
+        "megvii-inc.com",
+        "imageplusplus.com.cn",
+        "face-plus-plus.com",
+        "megcup.com",
+        "imageplusplus.com",
+        "imageplusplus.cn"
+      ],
+      "ip_cidr": [
+        "114.98.177.194/31",
+        "114.98.177.196/32"
+      ]
+    }
+  ],
+  "version": 2
+}

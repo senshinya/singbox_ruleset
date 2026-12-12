@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "snap-dev.net",
+        "snapkit.co",
+        "snapchat.com",
+        "sc-cdn.net",
+        "snapads.com",
+        "snap.com"
+      ]
+    }
+  ],
+  "version": 2
+}
