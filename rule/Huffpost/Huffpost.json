@@ -1,0 +1,27 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "huffingtonpost.com.mx",
+        "huffpostarabi.com",
+        "huffingtonpost.gr",
+        "huffpostbrasil.com",
+        "huffingtonpost.co.uk",
+        "huffingtonpost.co.za",
+        "huffingtonpost.in",
+        "huffingtonpost.it",
+        "huffingtonpost.de",
+        "huffpost.com",
+        "huffingtonpost.kr",
+        "huffingtonpost.com.au",
+        "huffingtonpost.ca",
+        "huffingtonpost.com",
+        "huffingtonpost.fr",
+        "huffpostmaghreb.com",
+        "huffingtonpost.es",
+        "huffingtonpost.jp"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "crct.com",
+        "nntlj.com",
+        "crscl.com.cn",
+        "crecc.com.cn",
+        "tdpress.com",
+        "peoplerail.com",
+        "12306.cn",
+        "creip.cn",
+        "95306.cn",
+        "china-railway.com.cn",
+        "gzrailway.com.cn",
+        "rails.cn",
+        "95572.com",
+        "cre.cn",
+        "china-ric.com"
+      ]
+    }
+  ],
+  "version": 2
+}

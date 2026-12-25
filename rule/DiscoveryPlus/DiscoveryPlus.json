@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "dplus-northamerica.media-edge.prod-vod.h264.io",
+        "dplus-northamerica-cloudfront-gcs.prod-vod.h264.io",
+        "discovery-us.conax.cloud"
+      ],
+      "domain_keyword": [
+        "discovery.uplynk.com"
+      ],
+      "domain_suffix": [
+        "discovery.com",
+        "mobile-collector.newrelic.com",
+        "uplynk.com",
+        "dnitv.com",
+        "getblueshift.com",
+        "disco-api.com",
+        "discoveryplus.in",
+        "discoveryplus.com",
+        "discoveryplus.co.uk",
+        "litix.io",
+        "fwmrm.net"
+      ]
+    }
+  ],
+  "version": 2
+}

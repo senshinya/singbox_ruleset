@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "sandisk.com.br",
+        "wd.com",
+        "wdc.com",
+        "sandisk.com",
+        "sandisk.id",
+        "sandisk.co.kr",
+        "westerndigital.com",
+        "sandisk.in",
+        "sandisk.fr",
+        "sandisk.es",
+        "sandisk.it",
+        "sandisk.nl",
+        "sandisk.co.uk",
+        "g-technology.com",
+        "sandisk.com.tw",
+        "sandisk.ae",
+        "sandisk.sg",
+        "sandisk.cn",
+        "sandisk.hk",
+        "sandisk.com.tr",
+        "sandisk.co.jp",
+        "sandisk.com.au",
+        "sandisk.de"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dns-cert.cn",
+        "cnnic.cn",
+        "cilab.cn",
+        "cnnic.ac.cn",
+        "idatacn.cn",
+        "cyberspace.cn",
+        "6pilot.cn",
+        "surdata.cn",
+        "cnnic.com.cn",
+        "cnnic.net.cn",
+        "djt.org.cn",
+        "apira.org",
+        "cdnc.org",
+        "cfidlab.cn",
+        "idpcn.cn",
+        "apac.org.cn",
+        "cnnicresearch.cn",
+        "cnnic.net",
+        "dnswood.cn",
+        "sdns.cn",
+        "dnscert.cn",
+        "cnnic.org.cn",
+        "v6pilot.cn",
+        "snsroot.cn",
+        "apac.cn",
+        "internet.cn",
+        "cdns.cn",
+        "cnidp.cn",
+        "apirc.org",
+        "dnslab.cn",
+        "nanel.cn",
+        "myid.cn",
+        "cfid-lab.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

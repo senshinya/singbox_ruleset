@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "litv.tv",
+        "emome.net",
+        "xuite.net",
+        "gtlsca.nat.gov.tw",
+        "cht.com.tw",
+        "hinet.net",
+        "chtf.org.tw"
+      ]
+    }
+  ],
+  "version": 2
+}
