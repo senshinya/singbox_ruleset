@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "wmff.warnermediacdn.com"
+      ],
+      "domain_suffix": [
+        "h264.io",
+        "hbomax.com",
+        "discomax.com",
+        "cinemax.com",
+        "max.com",
+        "maxgo.com",
+        "hbomaxdash.s.llnwi.net",
+        "hbonow.com",
+        "hbomaxcdn.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.hbo.hbonow"
+      ]
+    }
+  ],
+  "version": 2
+}

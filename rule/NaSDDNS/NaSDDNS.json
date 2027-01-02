@@ -1,0 +1,59 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "qcloud"
+      ],
+      "domain_suffix": [
+        "dnsapi.cn",
+        "nat123.com",
+        "dns-dns.com",
+        "changeip.com",
+        "api.nn.ci",
+        "synology.cn",
+        "elb.amazonaws.com",
+        "checkipv6.synology.com",
+        "whatismyip.akamai.com",
+        "suo.yt",
+        "3322.org",
+        "netdata.cloud",
+        "portcheck.transmissionbt.com",
+        "quickconnect.to",
+        "checkip.synology.com",
+        "duckdns.org",
+        "ddns.synology.com",
+        "plex.direct",
+        "myqnapcloud.com",
+        "synocommunity.com",
+        "qnap.com",
+        "aliyuncs.com",
+        "account.synology.com",
+        "myddns.rocks",
+        "api.ipify.org",
+        "ddnsfree.com",
+        "dyndns.org",
+        "3322.net",
+        "plex.tv",
+        "checkport.synology.com",
+        "quickconnect.cn",
+        "tpddns.cn"
+      ],
+      "ip_cidr": [
+        "52.200.32.0/24",
+        "34.226.9.0/24",
+        "50.16.43.0/24",
+        "3.231.124.0/24",
+        "18.214.42.0/24",
+        "34.199.209.0/24",
+        "44.209.213.0/24",
+        "52.86.69.0/24",
+        "34.234.183.0/24",
+        "54.159.2.0/24",
+        "34.235.82.0/24",
+        "100.24.218.0/24",
+        "54.166.1.0/24"
+      ]
+    }
+  ],
+  "version": 2
+}

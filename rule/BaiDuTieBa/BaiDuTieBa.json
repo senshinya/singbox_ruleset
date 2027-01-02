@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "cdn.hiphotos.baidu.com",
+        "tb5.bdstatic.com",
+        "fex.bdstatic.com",
+        "tb1.bdstatic.com",
+        "mobads-log.baidu.com",
+        "tb4.bdstatic.com",
+        "ecma.bdimg.com",
+        "tb2.bdstatic.com",
+        "mediago-static.cdn.bcebos.com",
+        "nsclick.baidu.com",
+        "passport.baidu.com",
+        "crab.baidu.com",
+        "tieba-ares.cdn.bcebos.com",
+        "cpro.baidustatic.com",
+        "miaowu.baidu.com",
+        "tb6.bdstatic.com",
+        "sofire.bdstatic.com",
+        "feed-image.baidu.com",
+        "tiebac.baidu.com",
+        "mobads.baidu.com",
+        "gomediago.baidu.com",
+        "als.baidu.com",
+        "gss0.bdstatic.com",
+        "dlswbr.baidu.com",
+        "gsp0.baidu.com",
+        "ns-strategy.cdn.bcebos.com",
+        "tiebapic.baidu.com",
+        "tbmsg.baidu.com",
+        "hmma.baidu.com",
+        "tb.himg.baidu.com",
+        "tb3.bdstatic.com"
+      ],
+      "domain_suffix": [
+        "tieba.baidu.com"
+      ]
+    }
+  ],
+  "version": 2
+}
